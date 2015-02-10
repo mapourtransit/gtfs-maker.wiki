@@ -1,13 +1,13 @@
 This page is very beta. Just some personal notes to describe how Miccolis can be mapped onto GTFS. 
 This page will be deleted or merged into the official documentation.
 
-## How public transport data are stored on OpenStreetMap
+### How public transport data are stored on OpenStreetMap
 
 Here we describe the convention we followed for mapping public transport data on OpenStreetMap.
 
-## OSM and GTFS
+### OSM and GTFS
 
-### Routes = master relations = bus lines 
+#### Routes = master relations = bus lines 
 Master relations correspond to [routes](https://developers.google.com/transit/gtfs/reference#routes_fields)
 
 * route_id = master.id
@@ -18,5 +18,5 @@ Master relations correspond to [routes](https://developers.google.com/transit/gt
 
 [Link to the builder](https://github.com/mapourtransit/gtfs-maker/blob/master/builders/routes.js)
 
-### Trips = relations member of a master relation = bus line variants, two way directions
+#### Trips = relations member of a master relation = bus line variants, two way directions
 Master relations have some member relations.
