@@ -48,3 +48,5 @@ Trips are physical about a route.
 * directions in two-way routes
 * variants
 * morning trips/evening trips
+
+calendar_dates are exceptions to the above rules. For example, special holidays.
