@@ -18,5 +18,14 @@ Master relations correspond to [routes](https://developers.google.com/transit/gt
 
 [Link to the builder](https://github.com/mapourtransit/gtfs-maker/blob/master/builders/routes.js)
 
-#### Trips = relations member of a master relation = bus line variants, two way directions
 Master relations have some member relations.
+The common case is when a route has two directions. 
+
+#### shapes = relations member of a master relation = geographical shape of a route
+
+
+#### trips + services = bus line variants, two way directions
+
+
+
+
