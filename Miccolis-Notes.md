@@ -39,7 +39,7 @@ A service is a cartesian product of a subset of these attributes
 * winter/summer times,
 * working/non working days.
 * school days
-* morning trips/evening trips
+
 
 For example, if a trip can change depending on winter/summer or working/nonworking or school/non school, we need 6 services.
 
@@ -47,4 +47,4 @@ Trips are physical about a route.
 
 * directions in two-way routes
 * variants
-
+* morning trips/evening trips
