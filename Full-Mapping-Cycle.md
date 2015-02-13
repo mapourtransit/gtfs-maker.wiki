@@ -14,7 +14,29 @@
 
 * maintainer needs account to upload releases of GTFS feed
 
-## Other Tools
+# Other Tools
 
-* EtherCalc - https://ethercalc.net/
-* JOSM - https://josm.openstreetmap.de/
+## EtherCalc
+https://ethercalc.net/
+
+## JOSM
+https://josm.openstreetmap.de/
+
+# Workflow
+
+## Spacial (Map)
+
+Repeat for each line
+
+1. collect gpx track
+2. upload to gh repo
+3. edit OSM with JOSM
+ 1. create Master Route
+ 2. create Routes
+ 3. add Master Route ID to gh repo
+
+## Temporal (Calendar)
+ 1. upload timetables sources to gh repo
+ 2. edit intermediate file with EtherCalc
+ 3. upload intermediate CSV to gh repo
+
