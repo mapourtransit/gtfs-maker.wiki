@@ -39,7 +39,7 @@ Repeat for each line
  3. add Master Route ID to gh repo
 
 ## Temporal (Calendar)
- 1. upload timetables sources to gh repo
+ 1. upload timetables sources to gh repo (PDF, XLSX etc.)
  2. edit intermediate file with EtherCalc
  3. upload intermediate CSV to gh repo
 
