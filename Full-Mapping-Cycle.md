@@ -3,7 +3,7 @@
 ## Github
 
 * organization and/or team account to host the repository
-* repository (e.g. matera-gtfs)
+* repository (e.g. matera-gtfs) *TODO:* suggest labels (OSM, timetables, tickets)
 
 ## Open Street Map
 
