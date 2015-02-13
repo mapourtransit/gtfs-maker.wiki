@@ -40,7 +40,7 @@ Repeat for each line
 
 ## Temporal (Calendar)
  1. upload timetables sources to gh repo (PDF, XLSX etc.)
- 2. edit intermediate file with EtherCalc
+ 2. edit intermediate file with EtherCalc, Libre/Open Office etc.
  3. upload intermediate CSV to gh repo
 
 ## Economic (Tickets)
