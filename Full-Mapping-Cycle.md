@@ -16,8 +16,10 @@
 
 # Other Tools
 
-## EtherCalc
-https://ethercalc.net/
+## EtherCalc, Dataxplorer Explorer
+* https://ethercalc.net/
+* http://explorer.okfnlabs.org/#start
+
 
 ## JOSM
 https://josm.openstreetmap.de/
